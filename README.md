@@ -1,4 +1,4 @@
-# Olá, eu sou a Stefanny 👋
+# Stefanny Viana
 
 Sou estudante/entusiasta de tecnologia e estou construindo meus projetos por aqui.
 
