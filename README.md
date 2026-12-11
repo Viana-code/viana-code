@@ -4,7 +4,6 @@
   <!-- <img src="./assets/banner.png" alt="Banner Stefanny" width="100%" /> -->
 
   # Stefanny Viana
-  ### Full-stack developer com foco em design
 
   Transformo ideias em produtos digitais: **UI/UX bem pensada + código bem construído**.
 
