@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou a Stefanny 👋
 
-<!--
-**Viana-code/viana-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante/entusiasta de tecnologia e estou construindo meus projetos por aqui.
 
-Here are some ideas to get you started:
+## Sobre mim
+- 🌱 Atualmente aprendendo: **HTML, CSS, JavaScript, Git**
+- 💼 Interesses: desenvolvimento web e apps desktop
+- 🎯 Objetivo: evoluir como desenvolvedora e montar um portfólio sólido
+- 📫 Contato: [LinkedIn](SEU_LINK) • [Email](mailto:SEU_EMAIL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e ferramentas
+![Minhas skills](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)
+
+## Projetos em destaque
+- [Nome do projeto](LINK_DO_REPO) — breve descrição do que ele faz.
+- [Nome do projeto](LINK_DO_REPO) — breve descrição do que ele faz.
+
+## Estatísticas
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=viana-code&show_icons=true&theme=transparent)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=viana-code&layout=compact&theme=transparent)
